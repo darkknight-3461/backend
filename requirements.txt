@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic[email]
+pydantic-settings
+redis[hiredis]
+motor
+httpx
+requests
+python-multipart
+python-dotenv
+PyPDF2
+python-pptx
+python-docx
